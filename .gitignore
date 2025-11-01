@@ -1,0 +1,9 @@
+# Derleme artıkları
+bin/
+obj/
+
+# Büyük model dosyaları
+*.weights
+*.cfg
+*.xml
+*.names
