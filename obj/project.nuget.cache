@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "KY6rNevjgFg=",
+  "success": true,
+  "projectFilePath": "/Users/dogandalkiran/Desktop/C#ödevlerim/NesneTanimaOpenCV/NesneTanimaOpenCV.csproj",
+  "expectedPackageFiles": [
+    "/Users/dogandalkiran/.nuget/packages/opencvsharp4/4.9.0.20240103/opencvsharp4.4.9.0.20240103.nupkg.sha512",
+    "/Users/dogandalkiran/.nuget/packages/opencvsharp4.runtime.osx_arm64/4.8.1/opencvsharp4.runtime.osx_arm64.4.8.1.nupkg.sha512",
+    "/Users/dogandalkiran/.nuget/packages/system.memory/4.5.5/system.memory.4.5.5.nupkg.sha512",
+    "/Users/dogandalkiran/.nuget/packages/system.runtime.compilerservices.unsafe/6.0.0/system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "NesneTanimaOpenCV, OpenCvSharp4 (>= 4.8.1) öğesine bağımlı ancak OpenCvSharp4 4.8.1 bulunamadı. Yaklaşık bir en iyi eşleşme olan OpenCvSharp4 4.9.0.20240103 çözümlendi.",
+      "libraryId": "OpenCvSharp4",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- OpenCV için gerekli paketler -->
+  <!-- macOS ARM64 (Apple M chip) - Uyumlu versiyonlar! -->
+  <ItemGroup>
+    <PackageReference Include="OpenCvSharp4" Version="4.8.1" />
+    <PackageReference Include="OpenCvSharp4.runtime.osx_arm64" Version="4.8.1" />
+  </ItemGroup>
+
+  <!-- Haar Cascade XML ve config dosyalarını output dizinine kopyala -->
+  <ItemGroup>
+    <None Update="haarcascade_frontalface_default.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
